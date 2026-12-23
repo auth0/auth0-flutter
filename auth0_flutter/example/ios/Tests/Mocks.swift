@@ -171,6 +171,8 @@ class SpyPluginRegistrar: NSObject, FlutterPluginRegistrar {
 
     private(set) var delegate: FlutterPlugin?
 
+    let engineIdentifier: Int64 = 0
+
     func register(_ factory: FlutterPlatformViewFactory, withId: String) {}
 
     func publish(_ value: NSObject) {}
